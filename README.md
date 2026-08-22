@@ -8,7 +8,6 @@ I'm passionate about building software, solving real-world technical problems, a
 💻 Focus areas: Web Development (PHP), Software Engineering, IT Support & Cybersecurity
 🤝 Open to: Junior developer / IT support / cybersecurity entry-level roles
 📫 Reach me: LinkedIn · Email
-⚡ Fun fact: [add something personal — e.g., "I fix computers for fun and once rebuilt a whole PC lab."]
 🛠️ Tech Stack
 PHP
 JavaScript
@@ -26,21 +25,13 @@ GitHub
 
 💡 Edit the badges above to match the languages/tools you actually use — delete the ones you don't, add any missing ones (Java, C++, React, etc.). Badge generator: shields.io.
 
-📊 GitHub Stats
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=YOBUZULU&show_icons=true&theme=radical&hide_border=true" alt="Yobu's GitHub stats" /> <br/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOBUZULU&layout=compact&theme=radical&hide_border=true" alt="Top languages" /> </p>
-🚀 Featured Projects
-Replace these with links to your best repos. Pin 3–6 repositories in GitHub
-(Profile → Customize your pins) so they show here too.
-
 Project	Description	Tech
 🔒 Cybersecurity Lab Setup	Configured a penetration-testing lab environment	Kali Linux, VirtualBox
 🌐 Footprint & Network Scanning	Reconnaissance & scanning techniques	Nmap, Wireshark
-💻 [Your next project]	[One-line description]	[Tech]
 📜 Certifications & Learning
 🎓 BSc Computer Science — Supershine University (2026)
 🎓 Diploma in ICT with Education (Merit) — Supershine University (2025)
 🛡️ Cybersecurity & Penetration Testing — Networkwalks (in progress)
-🏅 [Add more: Google IT Support, freeCodeCamp, Cisco, etc.]
 📫 Let's Connect
 <p align="center"> <a href="https://www.linkedin.com/in/yobu-zulu-8b1062335"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> <a href="https://github.com/YOBUZULU"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a> </p>
 <div align="center"> <img src="https://komarev.com/ghpvc/?username=YOBUZULU&label=Profile+Visitors&color=2BE4F7&style=flat-square" alt="Profile views" /> </div><div align="center"> <i>Thanks for visiting — let's build something great! 🚀</i> </div>
