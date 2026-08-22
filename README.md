@@ -23,8 +23,6 @@ Linux
 Git
 GitHub
 
-💡 Edit the badges above to match the languages/tools you actually use — delete the ones you don't, add any missing ones (Java, C++, React, etc.). Badge generator: shields.io.
-
 Project	Description	Tech
 🔒 Cybersecurity Lab Setup	Configured a penetration-testing lab environment	Kali Linux, VirtualBox
 🌐 Footprint & Network Scanning	Reconnaissance & scanning techniques	Nmap, Wireshark
