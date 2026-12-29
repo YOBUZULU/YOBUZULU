@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Yobu Zulu</h1>
   <p><strong>Computer Scientist · ICT Professional · Cybersecurity Learner</strong></p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=22&amp;duration=3200&amp;pause=1100&amp;color=2BE4F7&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Computer+Science+%7C+ICT+Support;Web+Development+%7C+Data+Management;Cybersecurity+Learning+%7C+Authorised+Labs;Lusaka%2C+Zambia" alt="Animated text highlighting Computer Science, ICT support, web development, data management, cybersecurity learning, and Lusaka, Zambia" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=22&amp;duration=3200&amp;pause=1100&amp;color=2BE4F7&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Computer+Science+%7C+ICT+Support;Web+Development+%7C+Data+Management;Cybersecurity+Learning+%7C+Authorised+Labs;Lusaka%2C+Zambia" alt="Animated text highlighting Computer Science, ICT support, web development, data management, cybersecurity, and Lusaka, Zambia" />
 </div>
 
 ## About Me
